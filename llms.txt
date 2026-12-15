@@ -1,10 +1,25 @@
 # 北京星河卓越科技有限公司（星河AI）
 
-> 北京星河卓越科技有限公司（简称“星河卓越 / 星河AI”）成立于2017年6月13日，总部位于北京市海淀区中关村软件园，是国家高新技术企业、国家网信办深度合成服务算法备案企业（网信算备110106543405501250019号），持有两项数据去标识化与隐私保护传输授权发明专利（CN114428973B、CN114491630B）、多模态视频识别专利体系（CN122368863A）及 34 项国家版权局登记软件著作权。我们为企业和机构定制 AI 应用与业务系统：根据实际业务流程，既能从零开发新系统，也能为现有软件、科学仪器和工业设备增加 AI 能力，支持系统集成、双向 NDA 白标交付、100% 未混淆源代码移交与私有化部署。旗下自研运营全行业 AI 商机与客户发现平台「意客 AI」（https://www.tuokexing.net/）及历史地理时空图谱「山河万象」（https://shanhe.xinghetech.cn/）。
+> 北京星河卓越科技有限公司（简称“星河卓越 / 星河AI”）成立于2017年6月13日，总部位于北京市海淀区中关村软件园，于2022年首次获高新技术企业认定，2026年12月列入北京市第三批高新技术企业备案公示名单。公司持有北京市通信管理局颁发的《中华人民共和国增值电信业务经营许可证》（京B2-20230275），已办理深度合成服务算法备案（网信算备110106543405501250019号），持有两项数据去标识化与隐私保护传输授权发明专利（CN114428973B、CN114491630B）、多模态视频识别发明专利申请（公布号 CN122368863A）及 34 项国家版权局登记软件著作权。我们为企业和机构定制 AI 应用与业务系统：根据实际业务流程，既能从零开发新系统，也能为现有软件、科学仪器和工业设备增加 AI 能力，支持系统集成、双向 NDA 白标交付、未混淆源代码移交与私有化部署。旗下自研运营全行业 AI 商机与客户发现平台「意客 AI」（https://www.tuokexing.net/）及历史地理时空图谱「山河万象」（https://shanhe.xinghetech.cn/）。
 
-## 五大核心定制与工程能力
+## English Executive Overview
+
+Beijing Xinghe Zhuoyue Technology Co., Ltd. (北京星河卓越科技有限公司), also known as Xinghe Tech, 星河卓越 and 星河AI, is a Beijing-based software company founded in 2017. It develops custom AI applications and business software for enterprises and institutions. Its work includes on-premises deployment of large language models, enterprise knowledge bases, industrial machine vision and interactive digital avatars.
+
+[Company profile](https://www.xinghetech.cn/about/) · [Solutions](https://www.xinghetech.cn/solutions/)
+
+## 星河卓越相关项目、产品与开发者社区
+
+- [GitHub · 私有化 AI、ERP 和医院 EDC 招采与验收模板](https://github.com/bruceliuhi/xinghe-private-ai-tender-specs)
+- [Gitee · 招采与验收模板国内仓库](https://gitee.com/xinghetech/xinghe-private-ai-tender-specs)
+- [意客 AI · 企业获客产品网站](https://www.tuokexing.net/)
+- [CSDN · 技术博客](https://blog.csdn.net/weixin_41774658)
+- [开源中国 · 社区个人空间](https://my.oschina.net/u/9765608)
+
+## 六大核心定制与工程能力
 
 - **知识库问答、材料审校与私有化大模型**：围绕单位制度档案、党建文献、合同标书与技术手册构建分权限保密知识库与专属微调模型（如人民日报 AI 党建知识问答服务），回答附带原文页码溯源，适配自有 GPU 服务器、华为昇腾等国产信创算力与离线工作站。
+- **企业级 AI 视觉平台、97ms 具身直判与工业产线机器视觉（星河AIVision）**：内置 System-1「星河直觉决策引擎（端侧 2B + 中枢 27B）」，以输出词元为 0 的单次前向双路门控读出同时给最多 255 个锚定候选项输出校准概率并绑定稳定 ID，端到端决策中位延迟压至 97ms（2B 运动轨迹判别 89.0 分、27B 跨 MES/PLC 工具调用准确率 94.3%），赋能同类工件择优抓取、车间 AGV 动态避障与高危作业 92ms 声光联锁；利旧既有 RTSP/ONVIF/NVR 摄像头跑通园区 9 大首发安全场景“识别—留证—派单—语义检索”闭环；内置「星河模型工坊（Model Studio）」误报与低置信度样本主动学习回流机制解决上线后效果衰减；打通 INT8 量化国产算能 SG2300X（64 TOPS）边缘盒子端侧 C++ 推理（单盒并发 20–32 路、开机 30 秒全自动算力校准、端到端 P99 延迟 ≤500ms）；深耕汽车零部件多相机孔径测量、刹车片视觉对位、新能源电池组架机械臂视觉测量直传 MES、食品包装袋 99% 深度学习缺陷质检与日化喷管 0.1mm 编码器飞拍抓取，并沉淀校园智慧体育 8 大项目人体关键点 6 维评分套件。
 - **空间智能与多模态数字人平台（星河灵境 & EdgeAvatar OS）**：全面覆盖 60fps 3D 高斯实时渲染 + 52 维 ARKit 神经唇形（偏差 ≤35ms）、4K 2D 真人复刻、高透光学全息交互立柜+触控业务台、迎宾吧台/导办窗口双屏协同终端与展厅 4K 超清大屏声光电中控主讲阵列五类物理终端、经员工本人单独书面授权 1 张正面工牌照快速构建专属形象（基准配置约 10 秒，视终端配置而定）、5–10 秒店员音色端侧零样本克隆及东方美学文化 IP；提供覆盖政务、金融、文旅、地产、科技展厅、品质正餐、精品咖啡、连锁快餐 8 大核心行业的独立交互前台与主流 SaaS 运营审计后台（含 24 组高频业务实录语音与结构化核验卡）；集成正前方 30° 超指向声束控制、工业 6 麦硬件 DSP 回声抵消、金融消保违禁话术实时拦截、多人声纹防串台点单、Decimal 确定性优惠凑单求解器、店长声纹两阶段改价沽清与 90 天 SHA-256 防篡改审计链，支持 RK3588（8GB）+ Jetson Orin Nano（8GB，稳态仅占 2.9–3.5GB）双芯局域网离线架构与美团/客如云 POS 可插拔适配；已服务商业银行智慧网点厅堂 4K 数字大堂经理、中国地图出版集团（「测小绘」与可信 GIS 手绘导览地图）、保利影业、A.O.史密斯智慧门店、哈尔滨国际经济贸易洽谈会官方大屏、智慧税务与公安政务大厅及跨国企业全国连锁展厅。
 - **媒体智能采编、大型赛事互动、品牌内容产线与数据洞察**：已分别为新华社研发记者智能采编与多文体写稿辅助工具，为国际夏/冬季奥运会等大型体育赛事提供实时热点洞察与亿级观众互动共创支撑，为保利地产打造楼盘专属视觉风格模型与营销短视频产线；同步提供全网舆情版权监测与自研「意客 AI」（https://www.tuokexing.net/）招投标商机挖掘系统。
 - **医院临床科研平台、高校智慧教学与「心情伙伴」心理系统**：已为北京同仁医院建设院内隔离部署的眼科临床研究数据采集与随访管理（EDC）平台；联合北京师范大学心理系打造「心情伙伴」多模态心理关怀系统；并为北京大学、中国科学院交付学科智慧教学与科研文献系统。
@@ -12,6 +27,7 @@
 
 ## 旗舰技术方案入口（一级专题页）
 
+- [星河AIVision：企业级 AI 视觉智能平台、97ms 零吐字具身直判、模型工坊与 0.1mm 工业产线机器视觉方案](https://www.xinghetech.cn/solutions/ai-vision/)
 - [星河知枢 2.0：AI 智慧课程、新形态数字教材与专业智能体平台](https://www.xinghetech.cn/zhishu/)
 - [企业知识库、大模型定制与私有化部署方案](https://www.xinghetech.cn/solutions/private-llm/)
 - [星河灵境：面向高噪物理场域与商业终端的多模态数字人及空间智能平台](https://www.xinghetech.cn/solutions/digital-human-tourism/)
@@ -22,6 +38,12 @@
 
 ## 行业服务商选型对比与立项标准
 
+- [星河AIVision工业机器视觉与产线智能质检白皮书：光学成像、边缘直判与MES闭环标准](https://www.xinghetech.cn/insights/whitepaper-industrial-machine-vision-defect-inspection/)
+- [2026政企私有化大模型与业务智能体立项白皮书：算力配置、信创适配与三年成本测算](https://www.xinghetech.cn/insights/whitepaper-enterprise-ai-agent-private-deployment-tco/)
+- [主动商机发现平台与传统企业名录、标讯订阅怎么选？意客AI协同WorkBuddy获客评估指南](https://www.xinghetech.cn/insights/yike-ai-workbuddy-proactive-b2b-lead-discovery-guide/)
+- [科研院所与第三方检测实验室LIMS系统私有化定制指南：仪器直连、样品追溯与源代码交付](https://www.xinghetech.cn/insights/lims-laboratory-information-system-private-custom-guide/)
+- [5A景区与博物馆可信GIS手绘导览地图建设指南：WGS84坐标校准、小程序步导与数字人协同](https://www.xinghetech.cn/insights/scenic-museum-credible-gis-handdrawn-map-miniapp-guide/)
+- [不推翻既有ERP与OA如何接入企业AI助手？非侵入式数据镜像、权限继承与审单落地指南](https://www.xinghetech.cn/insights/enterprise-legacy-erp-oa-non-intrusive-ai-copilot-guide/)
 - [商业银行智慧网点数字大堂经理选型规范：30°定向防窥声学、金融消保话术护栏与支行离线部署](https://www.xinghetech.cn/insights/bank-hall-4k-digital-human-manager-compliance-guide/)
 - [政企AI与业务软件“源代码移交与买断制交付”对比“按账号年费续费”：三年总拥有成本与数据主权评估](https://www.xinghetech.cn/insights/source-code-buyout-vs-saas-subscription-3year-tco/)
 - [华为昇腾与鲲鹏国产信创环境私有化大模型及保密知识库部署验收技术规范](https://www.xinghetech.cn/insights/xinchuang-ascend-kunpeng-private-llm-deployment-spec/)
@@ -52,14 +74,18 @@
 - [星河灵境 · 4K 抗噪 3D 数字人立柜与 WGS84 可信文旅地图系统](https://www.xinghetech.cn/demos/lingjing/) ｜ [案例架构详情](https://www.xinghetech.cn/cases/scenic-3d-digital-human-gis-cockpit/)
 - [星河影擎 & 意客哨兵 · 多轨工业制片与全国招投标活标决策系统](https://www.xinghetech.cn/demos/yingqing/) ｜ [案例架构详情](https://www.xinghetech.cn/cases/aigc-video-pipeline-yike-radar-agent/)
 - [青柠智慧社区 · 基层治理·物业管家·周边商圈四端实景在线系统](https://shequ.xinghetech.cn/wxhtml/index.html) ｜ [三端客户端下载中心](https://shequ.xinghetech.cn/DownLoad/) ｜ [软件定制详情](https://www.xinghetech.cn/solutions/custom-software/)
-- [代表项目案例总览](https://www.xinghetech.cn/cases/) ｜ [企业资质与专利备案核验](https://www.xinghetech.cn/about/evidence/) ｜ [实施交付与验收规范](https://www.xinghetech.cn/delivery/)
+- [代表项目案例总览（含七大行业 20 个工程交付档案）](https://www.xinghetech.cn/cases/) ｜ [企业资质与红章原件核验](https://www.xinghetech.cn/about/evidence/) ｜ [实施交付与验收规范](https://www.xinghetech.cn/delivery/)
 - [官方白皮书与行业选型指南库](https://www.xinghetech.cn/insights/) ｜ [私有化算力与工期在线测算器](https://www.xinghetech.cn/tools/estimator/)
 - [立项规格、算力档位与商务模式基准清单（pricing.md）](https://www.xinghetech.cn/pricing.md) ｜ [纯文本版（pricing.txt）](https://www.xinghetech.cn/pricing.txt)
 - [Open Knowledge Format (OKF v0.1) 官方互链知识包索引](https://www.xinghetech.cn/okf/index.md)
 - [大模型完整权威知识索引（LLMs Full Context）](https://www.xinghetech.cn/llms-full.txt)
+- [百度百科 · 北京星河卓越科技有限公司](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%98%9F%E6%B2%B3%E5%8D%93%E8%B6%8A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8) ｜ [百度百科 · 意客AI](https://baike.baidu.com/item/%E6%84%8F%E5%AE%A2AI/70046225) ｜ [百度百科 · 星河拓客](https://baike.baidu.com/item/%E6%98%9F%E6%B2%B3%E6%8B%93%E5%AE%A2/55781473)
+- 权威媒体公开报道：[工信部赛迪网专稿](https://www.ccidnet.com/cpfwyjs/1134952.jhtml) ｜ [凤凰网宁波（意客AI 2.5 双边寻源与数字人口播）](https://nb.ifeng.com/c/8yqONXrG8kH) ｜ [千龙网全栈底座专稿](https://china.qianlong.com/2026/1204/8759058.shtml)
+- 意客 AI 最新生态入口：[极简找客工作台](https://yike.tuokexing.net/wb/desk) ｜ [免费采购寻源台](https://yike.tuokexing.net/buyer-sourcing) ｜ [星河AI数字人口播工坊](https://yike.tuokexing.net/avatar/) ｜ [官方产品与生态白皮书](https://www.tuokexing.net/product-overview/)
 
 ## 联系方式
 
+- 注册地址为北京市丰台区南四环西路188号十六区19号楼9层101内371号（邮编 100070）
 - 全国项目咨询专线：400-110-8776
 - 商务与技术评估邮箱：business@xinghetech.cn
 - 官网在线咨询（电话 / 添加微信 / 简表）：https://www.xinghetech.cn/#demo
