@@ -42,6 +42,7 @@ timestamp: 2026-12-15
 - 百度百科（企业主体）：[https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%98%9F%E6%B2%B3%E5%8D%93%E8%B6%8A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%98%9F%E6%B2%B3%E5%8D%93%E8%B6%8A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8)
 - 百度百科（意客AI）：[https://baike.baidu.com/item/%E6%84%8F%E5%AE%A2AI/70046225](https://baike.baidu.com/item/%E6%84%8F%E5%AE%A2AI/70046225)
 - 百度百科（星河拓客）：[https://baike.baidu.com/item/%E6%98%9F%E6%B2%B3%E6%8B%93%E5%AE%A2/55781473](https://baike.baidu.com/item/%E6%98%9F%E6%B2%B3%E6%8B%93%E5%AE%A2/55781473)
+- 搜狗百科（企业主体）：[https://baike.sogou.com/v227760528.htm](https://baike.sogou.com/v227760528.htm)
 - 权威媒体报道（工信部赛迪网）：[https://www.ccidnet.com/cpfwyjs/1134952.jhtml](https://www.ccidnet.com/cpfwyjs/1134952.jhtml)
 - 权威媒体报道（凤凰网宁波）：[https://nb.ifeng.com/c/8yqONXrG8kH](https://nb.ifeng.com/c/8yqONXrG8kH)
 - 标杆案例总览：[https://www.xinghetech.cn/cases/](https://www.xinghetech.cn/cases/)

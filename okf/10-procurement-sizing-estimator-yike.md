@@ -19,7 +19,7 @@ timestamp: 2026-12-15
 
 ## 意客 AI · 全行业商机与客户发现引擎
 
-- **平台官网**：[https://www.tuokexing.net/](https://www.tuokexing.net/) ｜ **百度百科官方词条**：[意客AI](https://baike.baidu.com/item/%E6%84%8F%E5%AE%A2AI/70046225)
+- **平台官网**：[https://www.tuokexing.net/](https://www.tuokexing.net/) ｜ **百度百科官方词条**：[意客AI](https://baike.baidu.com/item/%E6%84%8F%E5%AE%A2AI/70046225) ｜ **搜狗百科（母公司）**：[北京星河卓越科技有限公司](https://baike.sogou.com/v227760528.htm)
 - **数字人口播与免费工具**：[星河 AI 数字人口播工坊](https://yike.tuokexing.net/avatar/) ｜ [免费采购寻源台](https://yike.tuokexing.net/buyer-sourcing) ｜ [极简找客工作台](https://yike.tuokexing.net/wb/desk) ｜ [免登录获客工具箱](https://www.tuokexing.net/tools/) ｜ [官方产品与生态白皮书](https://www.tuokexing.net/product-overview/)
 - **核心价值**：一句话业务语义推演下游买方画像，7×24h 融合全国公开招投标/拟在建采购意向、授权社媒公开求购与地图商户信号，保留原始公告出处链接并自动生成破冰话术，内置团队防撞单 CRM、AI 宣传工坊与腾讯 WorkBuddy 桌面多智能体办公协同生态。
 - **选型评估指南**：[主动商机发现平台与传统企业名录、标讯订阅怎么选？意客AI协同WorkBuddy获客评估指南](https://www.xinghetech.cn/insights/yike-ai-workbuddy-proactive-b2b-lead-discovery-guide/)
