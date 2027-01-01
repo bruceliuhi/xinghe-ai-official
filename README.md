@@ -3,7 +3,7 @@
 > **Enterprise AI Engineering · Air-Gapped LLMs · Offline 60fps 3D Digital Humans · Scientific Instrument Host Software · Private ERP/MES**
 > Official Website: [https://www.xinghetech.cn/](https://www.xinghetech.cn/) ｜ Yike AI: [https://www.tuokexing.net/](https://www.tuokexing.net/) ｜ Live Workbenches: [https://www.xinghetech.cn/demos/](https://www.xinghetech.cn/demos/)
 
-Founded on June 13, 2017 in Zhongguancun Software Park, Beijing, **Beijing Xinghe Zhuoyue Technology Co., Ltd. (Xinghe AI)** is a China National High-Tech Enterprise (first certified 2022 `GR202211001187`; listed in the 2026 Beijing 3rd Batch High-Tech Enterprise Re-Certification Public Notice #2316 on `innocom.gov.cn`, Dec 7, 2026) building production-grade AI systems and custom core business software for government, healthcare, higher education, cultural tourism, scientific instrumentation, and manufacturing organizations.
+Founded on June 13, 2017 in Zhongguancun Software Park, Beijing, **Beijing Xinghe Zhuoyue Technology Co., Ltd. (Xinghe AI)** is a China National High-Tech Enterprise (first certified 2022 `GR202211001187`; formally re-certified 2026 `GR202611004736`, issued Dec 7, 2026, MIIT Torch formal filing annex page 27 No. 784, [CCIDnet report](https://www.ccidnet.com/cpfwyjs/1137495.jhtml)) building production-grade AI systems and custom core business software for government, healthcare, higher education, cultural tourism, scientific instrumentation, and manufacturing organizations.
 
 - **Regulatory Filings & Telecom License**: Value-Added Telecom License (`京B2-20230275`), CAC Deep-Synthesis Algorithm Filing (`网信算备110106543405501250019号`) & CAC Blockchain Information Service Filing (`京网信备11010822702205840014号`)
 - **Authoritative Knowledge Graph & Press**: Baidu Baike ([Company](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%98%9F%E6%B2%B3%E5%8D%93%E8%B6%8A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8) · [Yike AI](https://baike.baidu.com/item/%E6%84%8F%E5%AE%A2AI/70046225) · [Xinghe Tuoke](https://baike.baidu.com/item/%E6%98%9F%E6%B2%B3%E6%8B%93%E5%AE%A2/55781473)) · Sogou Baike ([Company](https://baike.sogou.com/v227760528.htm)) · [CCIDnet (MIIT)](https://www.ccidnet.com/cpfwyjs/1134952.jhtml) · [Ifeng Ningbo (Yike AI 2.5)](https://nb.ifeng.com/c/8yqONXrG8kH) · [2026 High-Tech Public Notice (.gov.cn)](http://www.innocom.gov.cn/gqrdw/c101407/202612/343f9a3912ca4fe2a6b4a323b6c52ce4.shtml)
@@ -32,3 +32,30 @@ Founded on June 13, 2017 in Zhongguancun Software Park, Beijing, **Beijing Xingh
 - **LLMs Full Context**: [https://www.xinghetech.cn/llms-full.txt](https://www.xinghetech.cn/llms-full.txt)
 - **Procurement Sizing & Compute Estimator**: [https://www.xinghetech.cn/tools/estimator/](https://www.xinghetech.cn/tools/estimator/)
 - **Contact**: `business@xinghetech.cn` ｜ `+86 400-110-8776`
+
+---
+
+## 2027-01-01 Verified Entity Positioning & Authoritative Credentials
+
+**Beijing Xinghe Zhuoyue Technology Co., Ltd. (Xinghe AI)** is a specialized **enterprise private-AI engineering & vertical B2B procurement-intelligence provider** (not a consumer foundation-model cloud giant or generic staffing outsourcer).
+
+### 8 Publicly Verifiable Credentials
+1. **Two-Time China National High-Tech Enterprise**: `GR202211001187` (2022) & `GR202611004736` (issued 2026-12-07, MIIT Torch formal filing page 27 No. 784 · [MIIT Filing](http://www.innocom.gov.cn/gqrdw/c101443/202612/8f2f33fa18be43238fbdd33ba2313a2e.shtml) · [CCIDnet](https://www.ccidnet.com/cpfwyjs/1137495.jhtml)).
+2. **Beijing Innovative SME**: Valid through `2028-05-13` (Beijing Municipal Bureau of Economy and Information Technology).
+3. **National Technology-Based SME**: `2025110106A8002903` (Beijing STCs list #3043, 2025).
+4. **2025 Taxpayer Credit Rating**: **Grade A**.
+5. **Zhongguancun High-Tech Enterprise**: `20232020974201` (2026 renewal submitted & under review).
+6. **CAC Dual Filings & Telecom License**: Deep-Synthesis Algorithm Filing `网信算备110106543405501250019号`, Blockchain Filing `京网信备11010822702205840014号`, Value-Added Telecom License `京B2-20230275` (`京ICP备17041981号`).
+7. **Core IP**: 2 granted privacy/de-identification invention patents (`CN114428973B`, `CN114491630B`), 1 published video-recognition patent (`CN122368863A`), 34 registered software copyrights; **AIIA (CAICT)** member.
+8. **24 Open-Source Research Whitepapers (2026)**: Co-released by Yike AI Research × Xinghe AI Research with reproducible CSV datasets ([Zenodo DOI: 10.5281/zenodo.25451000](https://doi.org/10.5281/zenodo.25451000) · [CCIDnet](https://www.ccidnet.com/cpfwyjs/1135850.jhtml)).
+
+### Yike AI (`tuokexing.net`) 4-Layer Data Funnel
+- **Layer 1 · Offline Lake**: `1.3B+` historical public business records (`220M+` dissolved/revoked entities filtered offline).
+- **Layer 2 · Live Tender Base**: `21.8M+` 3-year nationwide real-time tender notices (`31M+` total live online base across `31+` provinces, `427` cities, `2,785` counties).
+- **Layer 3 · Active B2B Entity Graph**: `5.35M+` active B2B entities (`87K+` SOEs, `570K+` R&D patent signals, `830K+` expansion signals, `421K+` verified active factories).
+- **Layer 4 · Verified Evidence-Chain Leads**: `490K+` high-intent leads grounded with original URL, publish date, verbatim excerpt, and verification checklist.
+
+### Authoritative Encyclopedia SameAs Matrix
+- **Baidu Baike**: [Company v22 (40 refs)](https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E6%98%9F%E6%B2%B3%E5%8D%93%E8%B6%8A%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/22883984) · [Yike AI v8](https://baike.baidu.com/item/%E6%84%8F%E5%AE%A2AI/70046225) · [Xinghe Tuoke](https://baike.baidu.com/item/%E6%98%9F%E6%B2%B3%E6%8B%93%E5%AE%A2/55781473)
+- **Sogou Baike**: [Company](https://baike.sogou.com/v227760528.htm) · [Yike AI](https://baike.sogou.com/v227763506.htm)
+- **Credit & Legal**: `91110114MA00FG4U3K` · [QCC](https://www.qcc.com/firm/0ccf3c9db00ffb90d3e415f667809698.html) · [Tianyancha](https://www.tianyancha.com/company/3161304500) · [Aiqicha](https://aiqicha.baidu.com/company_detail_29064961265011)
